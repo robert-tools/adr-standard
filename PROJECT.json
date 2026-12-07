@@ -1,0 +1,16 @@
+{
+    "$schema": "https://willi84.github.io/project-tracking-record/project.schema.json",
+    "🗂️ name": "adr-standard",
+    "🎯 goal": "A standard ADR template",
+    "🔖 version": "1.0.0",
+    "📄 id": "ROB-001",
+    "⚖️ license": "Apache License 2.0",
+    "👩 author": "Robert Willemelis",
+    "🚦 status": "active",
+    "🏷️ tags": ["architecture", "standard", "ADR"],
+    "📜 architecture": [
+      "docs/adrs/001-adr-overview.md",
+      "docs/adrs/002-adr-architecture.md",
+      "docs/adrs/003-adr-headings.md"
+    ]
+}
